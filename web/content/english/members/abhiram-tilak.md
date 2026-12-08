@@ -7,6 +7,9 @@ social:
   - name: github
     icon: fa-brands fa-github
     link: https://github.com/abhiramtilakiiit
+  - name: linkedin
+    icon: fa-brands fa-linkedin
+    link: https://in.linkedin.com/in/abhiram-tilak-575402348
 start_month: January
 start_year: 2024
 end_month:

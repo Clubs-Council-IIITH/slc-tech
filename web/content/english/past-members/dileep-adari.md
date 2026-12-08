@@ -13,7 +13,7 @@ social:
 start_month: October
 start_year: 2023
 end_month:
-end_year: Present
+end_year:
 ---
 
 Dileep joined the team as Web Administrator in October 2023. He is an important member for maintaining and building the frontend of the website. He is a super fast full-stack developer and has a keen interest in web development. 

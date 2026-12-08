@@ -7,6 +7,9 @@ social:
   - name: github
     icon: fa-brands fa-github
     link: https://github.com/rithikreddypalla
+  - name: linkedin
+    icon: fa-brands fa-linkedin
+    link: https://in.linkedin.com/in/palla-rithik-reddy-63784714b
 start_month: February
 start_year: 2025
 end_month:

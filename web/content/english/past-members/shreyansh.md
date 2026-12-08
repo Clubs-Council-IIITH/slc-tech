@@ -13,7 +13,7 @@ social:
 start_month: May
 start_year: 2024
 end_month:
-end_year: Present
+end_year:
 ---
 
 Shreyansh started in the team in 2024 as Web Administrator mainly responsible for the frontend design and development. He has worked on various projects like CAS redesign and the dark-mode functionality.
