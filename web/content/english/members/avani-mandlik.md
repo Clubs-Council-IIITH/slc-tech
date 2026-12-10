@@ -1,7 +1,7 @@
 ---
 title: Avani Mandlik
 email: avani.mandlik@research.iiit.ac.in
-image: ""
+image: "/images/members/avani-mandlik.jpg"
 description: this is meta description
 social:
   - name: github
@@ -16,4 +16,4 @@ end_month:
 end_year: Present
 ---
 
-Avani Mandlik is a System Administrator in the Tech Team.
+Avani Mandlik is a System Administrator in the Tech Team. Avani does a lot of the backend and server-side work, helps migrate codebases, and sets up CI/CD pipelines for the team's projects.

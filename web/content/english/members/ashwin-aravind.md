@@ -1,7 +1,7 @@
 ---
 title: Ashwin Aravind
 email: ashwin.aravind@research.iiit.ac.in
-image: ""
+image: "/images/members/ashwin-aravind.jpg"
 description: this is meta description
 social:
   - name: github
@@ -16,4 +16,4 @@ end_month:
 end_year: Present
 ---
 
-Ashwin Aravind is a Web Administrator (WordPress and PHP) in the Tech Team.
+Ashwin Aravind is a Web Administrator in the Tech Team. Ashwin mainly joined the team for WordPress and PHP development, and also helps out with a lot of the team's maintenance work across projects.
