@@ -67,8 +67,29 @@ jobs:
       - name: Install npm dependencies
         run: npm install --no-audit --no-fund
 
+      # Reports are internal: keep them in the self-hosted build (deploy.sh),
+      # but strip them from the public GitHub Pages build.
+      - name: Remove reports section (public build only)
+        run: |
+          rm -rf content/english/reports assets/images/reports
+          node -e '
+            const fs = require("fs");
+            const f = "config/_default/menus.en.toml";
+            const s = fs.readFileSync(f, "utf8");
+            const o = s.replace(/^\[\[main\]\]\s*\nname\s*=\s*"Reports"[^\[]*?(?=^\s*(#|\[|$))/m, "");
+            if (o === s) { console.error("Reports menu entry not found in " + f); process.exit(1); }
+            fs.writeFileSync(f, o);
+          '
+
       - name: Build
         run: npm run build -- --baseURL "${{ steps.pages.outputs.base_url }}/"
+
+      - name: Verify no reports in output
+        run: |
+          if [ -e public/reports ] || grep -rqi "Monthly Progress report" public; then
+            echo "::error::Report content found in public build output"
+            exit 1
+          fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
